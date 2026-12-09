@@ -73,6 +73,7 @@ export default function RizEnergyHomepage() {
     'https://rizenergy.com/images/g2.jpg',
     'https://rizenergy.com/images/APG&E.jpg',
     'https://rizenergy.com/images/g3.3-1.jpg',
+    'https://www.rizenergy.com/images/logo-smartenergy.png',
     'https://rizenergy.com/images/budget-power.png',
     'https://rizenergy.com/images/iron-horse.png',
     'https://rizenergy.com/images/truepower.png',
