@@ -30,7 +30,7 @@ const partners = [
   {
     name: 'True Power',
     image: 'https://rizenergy.com/images/truepower.png',
-    link: 'https://truepower.com/broker/RIZ-ENERGY',
+    link: 'https://portal.truepower.com/signup?ref=RIZ-ENERGY',
   },
   {
     name: 'Constellation',
@@ -43,9 +43,9 @@ const partners = [
     link: 'https://enroll.atlantexpower.com/Enrollment/Default.aspx?zipCode=&promoCode=RIZENERGY',
   },
   {
-    name: 'Branch Power',
-    image: 'https://rizenergy.com/images/branch-power.png',
-    link: 'https://www.branchenergy.com/',
+    name: 'Smart Power',
+    image: 'https://www.rizenergy.com/images/logo-smartenergy.png',
+    link: 'https://www.smartenergy.com',
   },
   {
     name: 'Think Energy',
